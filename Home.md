@@ -1,5 +1,3 @@
-Welcome to the Phoenix wiki.
-
 # [[JavaScript-API-documentation]]
 
 # Additional JS Libraries
@@ -21,4 +19,4 @@ Phoenix currently includes [underscorejs](http://underscorejs.org/docs/underscor
 - An anonymous config found on gist.
   - https://gist.github.com/anonymous/6dd96345f4a805dc7497
 
-Feel free to add a link to your own config above.
+Please add a link to your own config above.

@@ -8,6 +8,8 @@ Phoenix currently includes [underscorejs](http://underscorejs.org/docs/underscor
 
 # Example Configs
 
+- @smileykeith's config
+  - https://github.com/Keithbsmiley/dotfiles/blob/master/phoenix.js
 - @TeeTrinkers vim like modal config
   - https://gist.github.com/teetrinkers/9435065
 - @JasonM23's config in literate coffee-script

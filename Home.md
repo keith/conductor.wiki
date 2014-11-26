@@ -12,8 +12,6 @@ Phoenix currently includes [underscorejs](http://underscorejs.org/docs/underscor
   - https://gist.github.com/teetrinkers/9435065
 - @JasonM23's config in literate coffee-script
   - https://github.com/jasonm23/Phoenix-config/blob/master/.phoenix.litcoffee
-- @Jakemcc's config
-  - https://github.com/jakemcc/dotfiles/blob/master/phoenix.js
 - @sennah911's config
   - https://gist.github.com/sennah911/10012494
 

@@ -46,6 +46,7 @@ class Window
   static Array<Window> visibleWindowsMostRecentFirst()
   Array<Window> otherWindowsOnSameScreen()
   Array<Window> otherWindowsOnAllScreens()
+end
 ~~~
 
 Every screen (aka monitor or display) combines to form a giant rectangle. Every window lives in this

@@ -2,7 +2,7 @@ It's not written in JavaScript. But this pseudo-code conveys more information, s
 
 **Valid modifiers:** `cmd` | `alt` | `ctrl` | `shift` (case insensitive)
 
-**Valid keys:** single case insensitive character or special keys ([plus F-keys, numpad, etc. listed here](https://github.com/jasonm23/phoenix/blob/master/Phoenix/PHHotKey.m#L75-L131))
+**Valid keys:** single case insensitive character or special keys ([plus F-keys, numpad, etc. listed here](https://github.com/keith/conductor/blob/master/Conductor/Helpers/HotKey.m#L67-L123))
 
 
 ## Require
@@ -15,7 +15,7 @@ require('<path to some.js file>');
 ~~~
 
 If the path is a relative path it's resolved relative to the (real)
-location of the .phoenix.js file. If the .phoenix.js file is a symlink
+location of the `.conductor.js` file. If the `.conductor.js` file is a symlink
 the symlink is resolved before resolving the location of the required
 file.
 

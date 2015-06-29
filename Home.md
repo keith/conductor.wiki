@@ -2,7 +2,7 @@
 
 # Additional JS Libraries
 
-Phoenix currently includes [underscorejs](http://underscorejs.org/docs/underscore.html), you can use its features in your configs.
+Conductor currently includes [underscorejs](http://underscorejs.org/docs/underscore.html), you can use its features in your configs.
 
 # Example Configs
 

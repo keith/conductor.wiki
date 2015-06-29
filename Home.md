@@ -7,11 +7,9 @@ Phoenix currently includes [underscorejs](http://underscorejs.org/docs/underscor
 # Example Configs
 
 - @smileykeith's config
-  - https://github.com/Keithbsmiley/dotfiles/blob/master/phoenix.js
+  - https://github.com/keith/dotfiles/blob/master/conductor.js
 - @TeeTrinkers vim like modal config
   - https://gist.github.com/teetrinkers/9435065
-- @JasonM23's config in literate coffee-script
-  - https://github.com/jasonm23/Phoenix-config/blob/master/.phoenix.litcoffee
 - @sennah911's config
   - https://gist.github.com/sennah911/10012494
 

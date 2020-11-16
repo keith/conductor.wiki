@@ -26,12 +26,11 @@ This feature was contributed by @pascalw.
 ~~~java
 class api
   static Hotkey bind(String key, Array<String> mods, Function callback)
-  static void reload(String path)
+  static void reload()
   static void launch(String appName)
   static void alert(String message, double durationSeconds)
   static void runCommand(String commandPath, Array args)
   static void log(String message)
-  static void setTint(Array red, Array green, Array blue)
 end
 ~~~
 
